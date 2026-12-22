@@ -41,7 +41,7 @@ const Navbar = () => {
         <div className="hidden md:flex space-x-6 items-center ml-auto text-md">
           <Link href="/" className="text-gray-500 hover:text-gray-500 hover:text-gray-900">Home</Link>
           <Link href='#FeatureCards'  className="text-gray-500 hover:text-gray-500 hover:text-gray-900">Features</Link>
-          <Link href="#FeaturesSection"  className="text-gray-500 hover:text-gray-500 hover:text-gray-900">Snart Grid</Link>
+          <Link href="#FeaturesSection"  className="text-gray-500 hover:text-gray-500 hover:text-gray-900">Smart Grid</Link>
           <Link href="#Installationsetup"  className="text-gray-500 hover:text-gray-500 hover:text-gray-900">Trading Platform</Link>
           <Link href="/trade"  className="px-4 py-2 rounded-lg bg-[#34D399] text-white shadow-md hover:bg-[#2ca583] transition-all duration-300"> Get Started </Link>
 
