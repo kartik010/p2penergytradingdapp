@@ -2,7 +2,7 @@
 
 A prototype for trading renewable energy peer to peer on the Solana devnet, built alongside a research paper published on IEEE Xplore.
 
-**Paper:** [Smart Grids on Blockchain Using Solana as a Ledger](https://ieeexplore.ieee.org/document/11241475/) · **Case study:** https://kartiksharma-dev.framer.website/projects/smart-grids-on-blockchain
+**Live demo:** https://p2penergytradingdapp.vercel.app · **Paper:** [Smart Grids on Blockchain Using Solana as a Ledger](https://ieeexplore.ieee.org/document/11241475/) · **Case study:** https://kartiksharma-dev.framer.website/projects/smart-grids-on-blockchain
 
 ![Home page](./Capture.PNG)
 ![Trading page](./Capture1.PNG)
