@@ -10,7 +10,7 @@ const TradePage = () => {
     const { connection } = useConnection();
     const [trades, setTrades] = useState<{ signature: string; amount: number; price: number }[]>([]);
     const [amount, setAmount] = useState("");
-    const price = Math.floor(Math.random() * (9 - 2 + 1) + 2);
+    const [price, setPrice] = useState(5);
     const [totalCost, setTotalCost] = useState(0);
 
     useEffect(() => {
@@ -18,6 +18,7 @@ const TradePage = () => {
     }, [amount, price]);
 
     useEffect(() => {
+        setPrice(Math.floor(Math.random() * (9 - 2 + 1) + 2));
         async function loadTrades() {
             const tradeData = await fetchTradeHistory();
             setTrades(
@@ -84,7 +85,7 @@ const TradePage = () => {
 
                 <button
                     onClick={handleTrade}
-                    className="mt-6 px-6 py-3 bg-neonGreen text-black font-semibold rounded-lg w-full shadow-lg hover:bg-green-400 transition-all transform hover:scale-105"
+                    className="mt-6 px-6 py-3 bg-green-400 text-black font-semibold rounded-lg w-full shadow-lg hover:bg-green-300 transition-all transform hover:scale-105 disabled:opacity-60 disabled:cursor-not-allowed"
                     disabled={!publicKey || totalCost <= 0}
                 >
                     {publicKey ? `Sell Energy for ₹${totalCost}` : "Connect Wallet First"}
