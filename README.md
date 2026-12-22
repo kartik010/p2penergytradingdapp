@@ -1,73 +1,32 @@
-⚡ P2P Energy Trading DApp (Solana + Next.js)
-🚀 A decentralized energy trading platform on the Solana blockchain using Phantom Wallet for peer-to-peer transactions.
+# P2P Energy Trading DApp
 
-[screen](Capture1.PNG) ![screen](Capture.PNG)
+A prototype for trading renewable energy peer to peer on the Solana devnet, built alongside a research paper published on IEEE Xplore.
 
-🌟 Features
-✅ Decentralized Energy Trading – Trade renewable energy credits securely
-✅ Phantom Wallet Integration – Connect and trade using Solana blockchain
-✅ Real-Time Transaction Updates – View latest trades with live pricing
-✅ Modern UI (Tailwind + Glassmorphism) – Sleek, responsive, and futuristic design
-✅ Live Pricing System – Energy cost updates dynamically (₹2 - ₹9 per kWh)
+**Paper:** [Smart Grids on Blockchain Using Solana as a Ledger](https://ieeexplore.ieee.org/document/11241475/) · **Case study:** https://kartiksharma-dev.framer.website/projects/smart-grids-on-blockchain
 
-🔧 Tech Stack
-Frontend: Next.js (React), Tailwind CSS
-Blockchain: Solana, Solana Web3.js
-Wallet: Phantom Wallet Adapter
-State Management: React Hooks
-Deployment: Vercel / Netlify
-🚀 Installation & Setup
-1️⃣ Clone the Repository
-sh
-Copy
-Edit
-git clone https://github.com/kartik010/p2p-energy-trading.git
-cd p2p-energy-trading
-2️⃣ Install Dependencies
-sh
-Copy
-Edit
+![Home page](./Capture.PNG)
+![Trading page](./Capture1.PNG)
+
+## Features
+
+- Connect a Phantom wallet
+- Enter an amount of energy in kWh and see the total cost
+- Send a transfer on the Solana devnet with Solana Web3.js
+- See recent transactions, linked to Solana Explorer
+
+> This is a research prototype. It runs on devnet with test SOL. Energy prices, and the amounts shown for past trades, are simulated.
+
+## Tech stack
+
+Next.js, React, TypeScript, Tailwind CSS, Solana Web3.js, Solana Wallet Adapter
+
+## Run it locally
+
+```bash
+git clone https://github.com/kartik010/p2penergytradingdapp.git
+cd p2penergytradingdapp
 npm install
-3️⃣ Configure Solana Devnet
-Ensure your Solana CLI is configured for Devnet:
-
-sh
-Copy
-Edit
-solana config set --url https://api.devnet.solana.com
-4️⃣ Start the Development Server
-sh
-Copy
-Edit
 npm run dev
-📌 Visit: http://localhost:3000
+```
 
-📂 Project Structure
-bash
-Copy
-Edit
-/p2p-energy-trading
-│── /public         # Static assets (icons, images)
-│── /src
-│   ├── /app
-│   │   ├── /components  # Reusable UI components (Navbar, Features, Cards)
-│   │   ├── /trade       # Trade Page (Main DApp UI)
-│   │   ├── /api         # API Routes for trade processing
-│   │   ├── /providers   # Solana Wallet Provider
-│   │   ├── layout.tsx   # Root Layout (Includes WalletProvider)
-│   │   ├── globals.css  # Global Styles
-│── package.json        # Dependencies & Scripts
-│── tailwind.config.js  # Tailwind Custom Theme
-│── README.md           # Project Documentation
-🔥 How to Use
-1️⃣ Connect Phantom Wallet (Click "Connect Wallet")
-2️⃣ Enter Energy (kWh) to Trade
-3️⃣ See Dynamic Pricing (₹2 - ₹9 per kWh)
-4️⃣ Click "Sell Energy" to execute a trade
-5️⃣ View Transactions in History (Linked to Solana Explorer)
-
-🔗 Important Links
-🌐 Live Demo: https://your-app-url.com (Replace with your Vercel/Netlify link!)
-📜 Solana Devnet Faucet: https://faucet.solana.com (Get free test SOL for trading!)
-📖 Next.js Docs: https://nextjs.org/docs
-💰 Phantom Wallet: https://phantom.app
+Open http://localhost:3000, set Phantom to devnet, and get test SOL from https://faucet.solana.com.
